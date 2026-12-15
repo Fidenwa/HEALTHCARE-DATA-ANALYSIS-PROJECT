@@ -1,0 +1,101 @@
+Date,Health Condition,Age Group,Gender,Region,Treatment,Outcome,Treatment Cost
+01/04/2025,Asthma,18-35,Female,Rural,Surgery,Stable,20383
+02/06/2025,Heart Disease,66+,Female,Rural,Monitoring,Improved,97952
+02/02/2025,Cancer,36-50,Female,Suburban,Surgery,Worsened,89376
+28/05/2025,Arthritis,51-65,Male,Rural,Monitoring,Improved,48855
+11/01/2025,Cancer,0-17,Male,Suburban,Monitoring,Improved,49941
+17/06/2025,Hypertension,36-50,Male,Urban,Surgery,Worsened,97060
+28/03/2025,Obesity,51-65,Female,Urban,Lifestyle Change,Stable,64924
+04/04/2025,Hypertension,51-65,Female,Suburban,Therapy,Stable,43417
+27/06/2025,Asthma,51-65,Male,Urban,Surgery,Worsened,56024
+25/04/2025,Diabetes,66+,Female,Rural,Therapy,Improved,6765
+20/03/2025,Diabetes,66+,Male,Rural,Lifestyle Change,Stable,90354
+17/03/2025,Diabetes,51-65,Male,Rural,Medication,Improved,14603
+22/04/2025,Diabetes,18-35,Male,Suburban,Medication,Stable,25015
+30/05/2025,Heart Disease,36-50,Female,Urban,Medication,Improved,46605
+24/05/2025,Hypertension,18-35,Male,Rural,Lifestyle Change,Worsened,80337
+24/05/2025,Diabetes,0-17,Male,Rural,Lifestyle Change,Stable,34590
+03/02/2025,Diabetes,18-35,Male,Rural,Monitoring,Stable,90815
+09/04/2025,Obesity,18-35,Female,Urban,Therapy,Worsened,40753
+15/05/2025,Diabetes,36-50,Female,Urban,Surgery,Improved,43436
+01/03/2025,Cancer,36-50,Male,Suburban,Monitoring,Improved,63126
+23/06/2025,Cancer,66+,Female,Rural,Medication,Worsened,59411
+04/01/2025,Obesity,36-50,Female,Suburban,Surgery,Worsened,46861
+23/05/2025,Obesity,0-17,Male,Suburban,Lifestyle Change,Worsened,83485
+05/01/2025,Diabetes,18-35,Female,Suburban,Lifestyle Change,Stable,29027
+02/06/2025,Diabetes,0-17,Male,Rural,Monitoring,Stable,14888
+22/03/2025,Heart Disease,18-35,Male,Suburban,Lifestyle Change,Worsened,67364
+25/05/2025,Diabetes,18-35,Male,Urban,Medication,Worsened,44666
+19/04/2025,Heart Disease,66+,Female,Rural,Medication,Worsened,66705
+15/04/2025,Asthma,0-17,Male,Urban,Lifestyle Change,Worsened,11613
+27/03/2025,Hypertension,0-17,Female,Urban,Therapy,Worsened,64176
+22/03/2025,Heart Disease,0-17,Female,Rural,Lifestyle Change,Stable,99544
+02/04/2025,Arthritis,0-17,Female,Rural,Therapy,Stable,73783
+01/04/2025,Arthritis,0-17,Male,Rural,Lifestyle Change,Stable,49549
+23/01/2025,Arthritis,51-65,Female,Rural,Medication,Improved,48730
+23/01/2025,Cancer,66+,Male,Urban,Monitoring,Stable,42660
+20/06/2025,Obesity,36-50,Female,Rural,Lifestyle Change,Stable,88646
+15/01/2025,Obesity,0-17,Female,Urban,Surgery,Improved,31824
+29/01/2025,Diabetes,18-35,Female,Urban,Medication,Improved,83033
+27/02/2025,Asthma,51-65,Female,Urban,Therapy,Worsened,70445
+15/03/2025,Hypertension,0-17,Male,Rural,Therapy,Worsened,75572
+19/03/2025,Obesity,0-17,Female,Suburban,Monitoring,Worsened,36940
+31/01/2025,Diabetes,51-65,Female,Suburban,Medication,Stable,47637
+18/06/2025,Cancer,36-50,Male,Suburban,Surgery,Stable,75818
+12/04/2025,Hypertension,0-17,Female,Urban,Therapy,Stable,44210
+18/03/2025,Cancer,66+,Female,Rural,Therapy,Improved,94272
+30/05/2025,Obesity,0-17,Female,Rural,Therapy,Improved,11445
+01/02/2025,Cancer,0-17,Male,Rural,Therapy,Stable,71639
+17/04/2025,Asthma,36-50,Male,Suburban,Surgery,Improved,24849
+02/04/2025,Asthma,66+,Male,Rural,Lifestyle Change,Worsened,21250
+02/03/2025,Arthritis,51-65,Female,Rural,Lifestyle Change,Stable,80029
+23/02/2025,Asthma,18-35,Male,Rural,Therapy,Worsened,38518
+12/02/2025,Obesity,18-35,Female,Suburban,Therapy,Worsened,48398
+14/05/2025,Arthritis,0-17,Female,Urban,Medication,Stable,49902
+22/02/2025,Obesity,51-65,Male,Urban,Monitoring,Improved,59859
+05/04/2025,Heart Disease,0-17,Female,Suburban,Medication,Stable,36564
+25/02/2025,Diabetes,0-17,Male,Suburban,Monitoring,Improved,47308
+02/06/2025,Hypertension,0-17,Male,Suburban,Lifestyle Change,Stable,14317
+15/04/2025,Heart Disease,36-50,Female,Urban,Lifestyle Change,Improved,96964
+30/01/2025,Asthma,0-17,Female,Suburban,Medication,Worsened,69229
+26/06/2025,Arthritis,66+,Male,Rural,Lifestyle Change,Worsened,92199
+20/04/2025,Obesity,51-65,Female,Suburban,Monitoring,Stable,19941
+19/05/2025,Heart Disease,51-65,Male,Suburban,Lifestyle Change,Improved,49481
+01/01/2025,Arthritis,0-17,Male,Urban,Surgery,Stable,80361
+16/04/2025,Cancer,66+,Female,Urban,Lifestyle Change,Improved,18766
+16/05/2025,Diabetes,66+,Female,Suburban,Medication,Stable,15141
+29/03/2025,Diabetes,66+,Male,Rural,Surgery,Worsened,69923
+04/04/2025,Cancer,36-50,Male,Urban,Monitoring,Worsened,36743
+03/03/2025,Obesity,36-50,Male,Urban,Medication,Improved,62864
+14/06/2025,Diabetes,36-50,Female,Suburban,Monitoring,Worsened,6039
+03/01/2025,Arthritis,36-50,Female,Rural,Medication,Worsened,69250
+18/01/2025,Heart Disease,18-35,Male,Suburban,Therapy,Stable,7351
+21/05/2025,Obesity,0-17,Female,Rural,Surgery,Improved,47366
+16/02/2025,Cancer,18-35,Male,Urban,Monitoring,Worsened,5780
+30/04/2025,Heart Disease,18-35,Male,Suburban,Surgery,Worsened,55862
+09/01/2025,Obesity,36-50,Male,Suburban,Monitoring,Improved,95744
+12/02/2025,Cancer,36-50,Female,Suburban,Therapy,Improved,37860
+14/01/2025,Cancer,66+,Female,Rural,Therapy,Worsened,70886
+28/06/2025,Heart Disease,18-35,Male,Suburban,Therapy,Stable,63394
+19/05/2025,Heart Disease,18-35,Male,Urban,Medication,Improved,18219
+29/05/2025,Cancer,51-65,Male,Rural,Monitoring,Stable,44546
+26/06/2025,Hypertension,0-17,Male,Suburban,Therapy,Stable,77122
+23/01/2025,Asthma,36-50,Female,Urban,Surgery,Stable,50750
+13/03/2025,Diabetes,36-50,Female,Rural,Medication,Worsened,86617
+23/01/2025,Cancer,0-17,Male,Rural,Medication,Improved,10844
+27/03/2025,Hypertension,18-35,Female,Urban,Monitoring,Worsened,18291
+26/02/2025,Diabetes,51-65,Male,Suburban,Monitoring,Worsened,11834
+09/03/2025,Arthritis,66+,Male,Rural,Therapy,Worsened,66977
+07/04/2025,Hypertension,36-50,Female,Suburban,Lifestyle Change,Stable,87941
+29/01/2025,Obesity,18-35,Female,Suburban,Surgery,Stable,13269
+14/03/2025,Asthma,66+,Female,Suburban,Medication,Stable,10147
+22/03/2025,Arthritis,66+,Female,Rural,Therapy,Improved,66589
+02/04/2025,Obesity,0-17,Male,Rural,Lifestyle Change,Stable,21934
+30/05/2025,Asthma,51-65,Male,Suburban,Surgery,Stable,48810
+11/04/2025,Heart Disease,36-50,Male,Urban,Monitoring,Stable,39185
+30/05/2025,Heart Disease,0-17,Male,Suburban,Monitoring,Stable,94300
+19/02/2025,Diabetes,0-17,Male,Urban,Lifestyle Change,Worsened,74669
+12/06/2025,Cancer,0-17,Female,Urban,Surgery,Improved,15129
+08/04/2025,Diabetes,0-17,Female,Rural,Therapy,Worsened,34739
+19/01/2025,Cancer,18-35,Female,Suburban,Monitoring,Improved,84552
+21/04/2025,Obesity,51-65,Male,Rural,Monitoring,Improved,31322
